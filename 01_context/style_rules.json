@@ -3,11 +3,18 @@
     "source_template": "00_raw/templates/Шаблон курсовой работы.docx",
     "base_template": "04_templates/base_template.docx",
     "normative_basis": [
-      "ГОСТ Р 1.5—2012 (раздел 5, приложения А, В, Г, Д)",
-      "МУ к выполнению курсовой работы (стр. 54-62)",
+      "ГОСТ Р 1.5-2012 (раздел 5, приложения А, В, Г, Д)",
+      "МУ к выполнению курсовой работы (стр. 50-62)",
       "AGENTS.md (раздел 4)"
     ],
-    "notes": "Шаблон содержит шрифт Arial (как для официального издания стандарта) и одну секцию. Для первой редакции проекта стандарта применяется гарнитура Times New Roman (ГОСТ Р 1.5-2012 п. 5.2, МУ стр. 61, AGENTS.md) и разбиение документа на секции для корректных колонтитулов и римской/арабской нумерации."
+    "core_properties": {
+      "author": "Таланов А. С.",
+      "last_modified_by": "Таланов А. С.",
+      "comments": "",
+      "title": "Проект национального стандарта. Техническое задание. Требования к содержанию и оформлению",
+      "subject": "Курсовая работа по дисциплине «Технология разработки нормативно-технической документации»"
+    },
+    "notes": "Для первой редакции проекта стандарта применяется гарнитура Times New Roman (14 пт основной текст, 12 пт приложения/примечания/таблицы). Длинные тире (U+2014) запрещены; используются дефис '-' в обозначениях ГОСТ и короткое тире '–' (U+2013) в подписях, сокращениях и примечаниях. Блок подписей на последней странице проекта исключён."
   },
   "page_setup": {
     "format": "A4",
@@ -51,7 +58,7 @@
       "page_number_align": "right"
     },
     "3_standard_body": {
-      "description": "Первая страница, основная часть, приложения, Библиография, Библиографические данные",
+      "description": "Первая страница, основная часть, Приложение А, Библиография, Библиографические данные",
       "header_enabled": true,
       "header_lines": [
         { "text": "ГОСТ Р", "bold": true, "italic": false, "size_pt": 12, "align": "right" },
@@ -156,7 +163,7 @@
       "alignment": "right"
     },
     "date_intro_line": {
-      "text": "Дата введения —     —   —  ",
+      "text": "Дата введения –     –   –  ",
       "size_pt": 14,
       "alignment": "right"
     }
@@ -164,7 +171,7 @@
   "special_elements": {
     "table": {
       "caption_prefix": "Т а б л и ц а ",
-      "caption_separator": " — ",
+      "caption_separator": " – ",
       "caption_alignment": "left",
       "caption_size_pt": 12,
       "caption_no_trailing_dot": true,
@@ -177,20 +184,20 @@
     },
     "figure": {
       "caption_prefix": "Рисунок ",
-      "caption_separator": " — ",
+      "caption_separator": " – ",
       "caption_alignment": "center",
       "caption_size_pt": 12,
       "caption_no_trailing_dot": true
     },
     "note": {
-      "single_prefix": "П р и м е ч а н и е — ",
+      "single_prefix": "П р и м е ч а н и е – ",
       "multi_header": "П р и м е ч а н и я",
       "size_pt": 12,
       "first_line_indent_cm": 1.25,
       "require_trailing_dot": true
     },
     "example": {
-      "single_prefix": "Пример — ",
+      "single_prefix": "Пример – ",
       "multi_header": "Примеры",
       "size_pt": 12,
       "bold": true,
@@ -209,11 +216,31 @@
       "definition_capitalized": true,
       "require_trailing_dot": true,
       "repeated_term_in_box": true
+    },
+    "bibliographic_data_page": {
+      "include_signature_block": false,
+      "udc": "006.05:006.354",
+      "oks": "01.110"
     }
   },
   "lint_rules": {
     "forbidden_markers": ["[MISSING_SOURCE", "[TODO"],
     "forbidden_inline_chars_in_prose": ["%", "№"],
+    "forbid_em_dash": true,
+    "forbid_bold_list_items_in_standard": true,
+    "forbid_signature_block": true,
+    "forbidden_cliches": [
+      "в условиях стремительной цифровизации",
+      "стремительной цифровизации",
+      "ключевым фактором",
+      "комплексный подход",
+      "целостная система",
+      "обеспечивает гармонизацию",
+      "гармонизацию и синергию",
+      "синергию",
+      "в современном мире",
+      "динамично развивающемся"
+    ],
     "max_heading_depth": 4,
     "normative_refs_order": [
       "ГОСТ (межгосударственные, по возрастанию номера)",

@@ -1,0 +1,101 @@
+{
+  "files": [
+    {
+      "source": "00_raw/guidelines/МУ к выполнению курсовой работы.docx",
+      "type": "docx",
+      "pages_estimated": 68,
+      "paragraphs": 1029,
+      "tables": 9,
+      "total_chars": 111261,
+      "non_ws_chars": 96128,
+      "is_scan_blocker": false,
+      "extractor": "python-docx",
+      "output": "02_sources/parsed/guidelines_mu.md"
+    },
+    {
+      "source": "00_raw/guidelines/Этапы курсовой работы.docx",
+      "type": "docx",
+      "pages_estimated": 1,
+      "paragraphs": 3,
+      "tables": 1,
+      "total_chars": 1038,
+      "non_ws_chars": 860,
+      "is_scan_blocker": false,
+      "extractor": "python-docx",
+      "output": "02_sources/parsed/guidelines_stages.md"
+    },
+    {
+      "source": "00_raw/sources/ГОСТ 15.016-2016 (СРПП. Техническое задание. Требования к содержанию и оформлению).pdf",
+      "type": "pdf",
+      "pages": 30,
+      "total_chars": 86337,
+      "non_ws_chars": 74708,
+      "avg_non_ws_per_page": 2490.3,
+      "low_text_pages": 0,
+      "is_scan_blocker": false,
+      "extractor": "pymupdf4llm",
+      "output": "02_sources/parsed/src_gost_15_016_2016.md"
+    },
+    {
+      "source": "00_raw/sources/ГОСТ 19.201-78 (ЕСПД. Техническое задание. Требования к содержанию и оформлению).pdf",
+      "type": "pdf",
+      "pages": 4,
+      "total_chars": 6384,
+      "non_ws_chars": 5443,
+      "avg_non_ws_per_page": 1360.8,
+      "low_text_pages": 0,
+      "is_scan_blocker": false,
+      "extractor": "pymupdf4llm",
+      "output": "02_sources/parsed/src_gost_19_201_78.md"
+    },
+    {
+      "source": "00_raw/sources/ГОСТ 34.602-2020 (ИТ. Техническое задание на создание автоматизированной системы).pdf",
+      "type": "pdf",
+      "pages": 14,
+      "total_chars": 29066,
+      "non_ws_chars": 24606,
+      "avg_non_ws_per_page": 1757.6,
+      "low_text_pages": 1,
+      "is_scan_blocker": false,
+      "extractor": "pymupdf4llm",
+      "output": "02_sources/parsed/src_gost_34_602_2020.md"
+    },
+    {
+      "source": "00_raw/sources/ГОСТ Р 1.5-2012 Стандартизация в Российской Федерации. Стандарты национальные. Правила построения, изложения, оформления и обозначения.pdf",
+      "type": "pdf",
+      "pages": 27,
+      "total_chars": 65457,
+      "non_ws_chars": 56600,
+      "avg_non_ws_per_page": 2096.3,
+      "low_text_pages": 0,
+      "is_scan_blocker": false,
+      "extractor": "pymupdf4llm",
+      "output": "02_sources/parsed/src_gost_r_1_5_2012.md"
+    },
+    {
+      "source": "00_raw/sources/ГОСТ Р 2.105-2019  общие требования к текстовым документам.pdf",
+      "type": "pdf",
+      "pages": 58,
+      "total_chars": 128734,
+      "non_ws_chars": 110094,
+      "avg_non_ws_per_page": 1898.2,
+      "low_text_pages": 1,
+      "is_scan_blocker": false,
+      "extractor": "pymupdf4llm",
+      "output": "02_sources/parsed/src_gost_r_2_105_2019.md"
+    },
+    {
+      "source": "00_raw/sources/Технология разработки НТД -Источники.docx",
+      "type": "docx",
+      "pages_estimated": 45,
+      "paragraphs": 1703,
+      "tables": 14,
+      "total_chars": 235877,
+      "non_ws_chars": 205373,
+      "is_scan_blocker": false,
+      "extractor": "python-docx",
+      "output": "02_sources/parsed/src_ntd_sources.md"
+    }
+  ],
+  "scan_blockers": []
+}

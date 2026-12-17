@@ -103,6 +103,7 @@
       "space_after_pt": 12
     },
     "section_heading": {
+      "style_name": "Heading 1",
       "size_pt": 16,
       "bold": true,
       "alignment": "left",
@@ -111,10 +112,11 @@
       "no_hyphenation": true,
       "no_trailing_dot": true,
       "no_dot_after_number": true,
-      "space_before_pt": 14,
-      "space_after_pt": 6
+      "space_before_pt": 24,
+      "space_after_pt": 12
     },
     "subsection_heading": {
+      "style_name": "Heading 2",
       "size_pt": 14,
       "bold": true,
       "alignment": "left",
@@ -123,8 +125,8 @@
       "no_hyphenation": true,
       "no_trailing_dot": true,
       "no_dot_after_number": true,
-      "space_before_pt": 10,
-      "space_after_pt": 4
+      "space_before_pt": 18,
+      "space_after_pt": 8
     },
     "appendix_header": {
       "label_size_pt": 14,
@@ -162,15 +164,12 @@
       "size_pt": 12,
       "alignment": "right"
     },
-    "date_intro_line": {
-      "text": "Дата введения –     –   –  ",
-      "size_pt": 14,
-      "alignment": "right"
-    }
+    "include_date_intro_on_draft": false
   },
   "special_elements": {
     "table": {
-      "caption_prefix": "Т а б л и ц а ",
+      "caption_word": "Таблица",
+      "caption_char_spacing_twips": 60,
       "caption_separator": " – ",
       "caption_alignment": "left",
       "caption_size_pt": 12,
@@ -190,8 +189,10 @@
       "caption_no_trailing_dot": true
     },
     "note": {
-      "single_prefix": "П р и м е ч а н и е – ",
-      "multi_header": "П р и м е ч а н и я",
+      "single_word": "Примечание",
+      "multi_word": "Примечания",
+      "char_spacing_twips": 60,
+      "single_separator": " – ",
       "size_pt": 12,
       "first_line_indent_cm": 1.25,
       "require_trailing_dot": true
@@ -205,8 +206,11 @@
       "first_line_indent_cm": 1.25
     },
     "toc_in_draft": {
+      "use_native_word_toc_field": true,
+      "field_instruction": "TOC \\o \"1-2\" \\n 1-2 \\h \\z \\u",
+      "update_fields_on_open": true,
       "include_page_numbers": false,
-      "subsection_indent_chars": 2,
+      "subsection_indent_cm": 0.6,
       "include_appendix_status_in_parens": true
     },
     "term_article": {
